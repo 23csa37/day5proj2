@@ -1,0 +1,4 @@
+com\day5proj2\dao\BugDAO.class
+com\day5proj2\models\Bug.class
+com\day5proj2\util\DBUtil.class
+com\day5proj2\App.class
